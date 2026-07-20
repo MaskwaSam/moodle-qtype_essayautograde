@@ -2,6 +2,8 @@
 
 This fork adds a per-question option, **Defer AI grading to cron**, for Moodle `qtype_essayautograde`.
 
+For teacher-facing setup notes, see `TEACHER_AI_GRADING_NOTES.md`. For the edge-test report and fixed defects, see `EDGE_TEST_FINDINGS.md`.
+
 ## What changed
 
 - A new option field, `aidefergrading`, is stored in `qtype_essayautograde_options`.
