@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Generated/Expert Essay Autograde Exemplars</text>
+    </category>
+  </question>
+
+  <question type="essayautograde">
+    <name>
+      <text>EA Expert 01 - Photosynthesis Vocabulary Explanation</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Explain how a plant uses photosynthesis to make matter for growth. In your answer, connect the source of matter, the role of light energy, and the products made by the plant.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>A strong answer explains that photosynthesis uses light energy in chloroplasts to combine carbon dioxide and water into glucose, while oxygen is released.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <aiassistant></aiassistant>
+    <aipercent>0</aipercent>
+    <aidefergrading>0</aidefergrading>
+    <allowsimilarity>100</allowsimilarity>
+    <minwordlimit>60</minwordlimit>
+    <maxwordlimit>220</maxwordlimit>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html">
+      <text><![CDATA[<p><strong>Teacher rubric:</strong> Award full credit when the response accurately uses the target class vocabulary and explains the process, not just the word equation.</p>
+<ul>
+  <li>Identifies carbon dioxide and water as inputs.</li>
+  <li>Explains that light energy is captured in chloroplasts.</li>
+  <li>Names glucose as the food/matter used for growth.</li>
+  <li>Mentions oxygen as a released product.</li>
+  <li>Uses vocabulary accurately in complete sentences.</li>
+</ul>]]></text>
+    </graderinfo>
+    <responsetemplate format="html">
+      <text><![CDATA[<p>Photosynthesis helps a plant grow because...</p>]]></text>
+    </responsetemplate>
+    <responsesample format="html">
+      <text><![CDATA[<p>A plant uses light energy in chloroplasts to change carbon dioxide and water into glucose. The glucose provides matter and stored energy for growth, and oxygen is released.</p>]]></text>
+    </responsesample>
+    <enableautograde>1</enableautograde>
+    <itemtype>2</itemtype>
+    <itemcount>60</itemcount>
+    <showfeedback>2</showfeedback>
+    <showcalculation>2</showcalculation>
+    <showtextstats>2</showtextstats>
+    <textstatitems></textstatitems>
+    <showgradebands>2</showgradebands>
+    <addpartialgrades>1</addpartialgrades>
+    <showtargetphrases>2</showtargetphrases>
+    <errorcmid>0</errorcmid>
+    <errorpercent>0</errorpercent>
+    <errorfullmatch>0</errorfullmatch>
+    <errorcasesensitive>0</errorcasesensitive>
+    <errorignorebreaks>0</errorignorebreaks>
+    <correctfeedback format="html">
+      <text><![CDATA[<p>Your answer uses the required science vocabulary accurately.</p>]]></text>
+    </correctfeedback>
+    <incorrectfeedback format="html">
+      <text><![CDATA[<p>Review the photosynthesis inputs, location, and products.</p>]]></text>
+    </incorrectfeedback>
+    <partiallycorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer includes some required vocabulary; check which process details are missing.</p>]]></text>
+    </partiallycorrectfeedback>
+    <answers>
+      <targetphrase percent="100" divisor="5" fullmatch="1" casesensitive="0" ignorebreaks="1">photosynthesis</targetphrase>
+      <targetphrase percent="100" divisor="5" fullmatch="0" casesensitive="0" ignorebreaks="1">chloroplast</targetphrase>
+      <targetphrase percent="100" divisor="5" fullmatch="0" casesensitive="0" ignorebreaks="1">carbon dioxide</targetphrase>
+      <targetphrase percent="100" divisor="5" fullmatch="1" casesensitive="0" ignorebreaks="1">glucose</targetphrase>
+      <targetphrase percent="100" divisor="5" fullmatch="1" casesensitive="0" ignorebreaks="1">oxygen</targetphrase>
+    </answers>
+  </question>
+
+  <question type="essayautograde">
+    <name>
+      <text>EA Expert 02 - Energy Transfer Enough Writing Check</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A metal spoon is placed in a mug of hot tea. Explain how thermal energy moves from the tea into the spoon and then into the surrounding air. Use particle motion and collisions in your explanation.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Good responses connect the temperature difference to faster particle motion, collisions, conduction through the spoon, and energy transfer to the cooler air.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>14</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <aiassistant></aiassistant>
+    <aipercent>0</aipercent>
+    <aidefergrading>0</aidefergrading>
+    <allowsimilarity>10</allowsimilarity>
+    <minwordlimit>80</minwordlimit>
+    <maxwordlimit>260</maxwordlimit>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html">
+      <text><![CDATA[<p><strong>Teacher rubric:</strong> This question uses word-count autograding as a completion guard. Review content for scientific accuracy if the response will count toward a summative grade.</p>
+<ul>
+  <li>4 marks: 110 or more relevant words with a complete explanation.</li>
+  <li>2 marks: 70 or more relevant words with a partial explanation.</li>
+  <li>0 marks: too short, blank, or unrelated.</li>
+</ul>]]></text>
+    </graderinfo>
+    <responsetemplate format="html">
+      <text><![CDATA[]]></text>
+    </responsetemplate>
+    <responsesample format="html">
+      <text><![CDATA[<p>The hot tea has particles with more kinetic energy than the metal spoon. When the tea touches the spoon, particles collide and transfer energy into the metal. The energy conducts through the spoon as neighboring particles vibrate and collide. The spoon then transfers thermal energy to the cooler air around it until the temperature difference becomes smaller.</p>]]></text>
+    </responsesample>
+    <enableautograde>1</enableautograde>
+    <itemtype>2</itemtype>
+    <itemcount>110</itemcount>
+    <showfeedback>2</showfeedback>
+    <showcalculation>2</showcalculation>
+    <showtextstats>2</showtextstats>
+    <textstatitems>words</textstatitems>
+    <showgradebands>2</showgradebands>
+    <addpartialgrades>1</addpartialgrades>
+    <showtargetphrases>0</showtargetphrases>
+    <errorcmid>0</errorcmid>
+    <errorpercent>0</errorpercent>
+    <errorfullmatch>0</errorfullmatch>
+    <errorcasesensitive>0</errorcasesensitive>
+    <errorignorebreaks>0</errorignorebreaks>
+    <correctfeedback format="html">
+      <text><![CDATA[<p>Your response is long enough for a developed explanation.</p>]]></text>
+    </correctfeedback>
+    <incorrectfeedback format="html">
+      <text><![CDATA[<p>Your response is too short for this explanation task.</p>]]></text>
+    </incorrectfeedback>
+    <partiallycorrectfeedback format="html">
+      <text><![CDATA[<p>Your response has enough writing for partial credit but needs more development.</p>]]></text>
+    </partiallycorrectfeedback>
+    <answers>
+      <gradeband percent="50">70</gradeband>
+      <gradeband percent="100">110</gradeband>
+    </answers>
+  </question>
+
+  <question type="essayautograde">
+    <name>
+      <text>EA Expert 03 - Electric Circuits Rubric and Vocabulary</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A student says, "The bulb is dim because electricity gets used up as it goes around the circuit." Write a correction that explains current, voltage, resistance, and energy transfer in a closed circuit.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Current is not used up. The circuit transfers energy to components, and the amount of current depends on voltage, resistance, and the circuit arrangement.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>5.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>14</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <aiassistant></aiassistant>
+    <aipercent>0</aipercent>
+    <aidefergrading>0</aidefergrading>
+    <allowsimilarity>100</allowsimilarity>
+    <minwordlimit>80</minwordlimit>
+    <maxwordlimit>260</maxwordlimit>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html">
+      <text><![CDATA[<p><strong>Teacher rubric:</strong> Award credit for correcting the misconception and using circuit vocabulary accurately.</p>
+<ul>
+  <li>States that current is not used up around the circuit.</li>
+  <li>Explains that a closed circuit is required for continuous current.</li>
+  <li>Connects voltage to energy transferred per charge or the push from the source.</li>
+  <li>Connects resistance to reduced current and energy transfer in the bulb.</li>
+  <li>Uses complete causal language rather than a list of terms.</li>
+</ul>]]></text>
+    </graderinfo>
+    <responsetemplate format="html">
+      <text><![CDATA[<p>The statement should be corrected because...</p>]]></text>
+    </responsetemplate>
+    <responsesample format="html">
+      <text><![CDATA[<p>Electricity is not used up. In a closed circuit, current flows around the whole loop. The battery provides voltage, which transfers energy to charges. The bulb has resistance, so electrical energy is transferred to light and heat there, making the bulb glow.</p>]]></text>
+    </responsesample>
+    <enableautograde>1</enableautograde>
+    <itemtype>2</itemtype>
+    <itemcount>80</itemcount>
+    <showfeedback>2</showfeedback>
+    <showcalculation>2</showcalculation>
+    <showtextstats>2</showtextstats>
+    <textstatitems>words</textstatitems>
+    <showgradebands>2</showgradebands>
+    <addpartialgrades>1</addpartialgrades>
+    <showtargetphrases>2</showtargetphrases>
+    <errorcmid>0</errorcmid>
+    <errorpercent>0</errorpercent>
+    <errorfullmatch>0</errorfullmatch>
+    <errorcasesensitive>0</errorcasesensitive>
+    <errorignorebreaks>0</errorignorebreaks>
+    <correctfeedback format="html">
+      <text><![CDATA[<p>Your answer includes the required circuit vocabulary.</p>]]></text>
+    </correctfeedback>
+    <incorrectfeedback format="html">
+      <text><![CDATA[<p>Review current, voltage, resistance, and closed circuits.</p>]]></text>
+    </incorrectfeedback>
+    <partiallycorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer includes some target ideas but is missing part of the circuit explanation.</p>]]></text>
+    </partiallycorrectfeedback>
+    <answers>
+      <targetphrase percent="100" divisor="5" fullmatch="0" casesensitive="0" ignorebreaks="1">closed circuit</targetphrase>
+      <targetphrase percent="100" divisor="5" fullmatch="1" casesensitive="0" ignorebreaks="1">current</targetphrase>
+      <targetphrase percent="100" divisor="5" fullmatch="1" casesensitive="0" ignorebreaks="1">voltage</targetphrase>
+      <targetphrase percent="100" divisor="5" fullmatch="1" casesensitive="0" ignorebreaks="1">resistance</targetphrase>
+      <targetphrase percent="100" divisor="5" fullmatch="0" casesensitive="0" ignorebreaks="1">energy transfer</targetphrase>
+    </answers>
+  </question>
+
+  <question type="essayautograde">
+    <name>
+      <text>EA Expert 04 - Full AI Grade LM Studio Vaccine Response</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Explain how vaccination prepares the immune system to respond faster when a person later encounters the actual pathogen. Include antigen exposure, immune response, and immune memory.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>A strong answer explains that a vaccine safely exposes the immune system to an antigen, triggers a specific immune response, and creates memory cells that help the body respond faster later.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>6.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>14</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <aiassistant>aiprovider_openai</aiassistant>
+    <aipercent>100</aipercent>
+    <aidefergrading>1</aidefergrading>
+    <allowsimilarity>10</allowsimilarity>
+    <minwordlimit>60</minwordlimit>
+    <maxwordlimit>260</maxwordlimit>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html">
+      <text><![CDATA[Grade the student's answer using only the rubric below.
+Return exactly one minified JSON object and nothing else. Close every brace.
+Use this schema only:
+{"grade":number,"grademax":100,"feedback":{"strengths":"max 8 words","missing":"max 8 words","next_step":"max 8 words"}}
+
+Question: {{questiontext}}
+Student answer: {{answertext}}
+
+Rubric:
+- 25 points: Explains that a vaccine safely exposes the immune system to an antigen or weakened/inactive pathogen piece.
+- 20 points: Explains that the immune system recognizes the antigen and produces a specific response such as antibodies or activated immune cells.
+- 25 points: Explains immune memory, memory cells, or faster recognition after later exposure.
+- 20 points: Connects immune memory to a faster, stronger, or less severe response to the actual pathogen.
+- 10 points: Uses accurate biology language and avoids saying the vaccine causes the full disease.
+Give 100 only for a complete, accurate answer. Give 0 for blank, copied prompt, or unrelated work.]]></text>
+    </graderinfo>
+    <responsetemplate format="html">
+      <text><![CDATA[]]></text>
+    </responsetemplate>
+    <responsesample format="html">
+      <text><![CDATA[<p>A vaccine exposes the immune system to an antigen from a pathogen without causing the full disease. The immune system responds by making antibodies and activating cells that recognize that antigen. Some cells become memory cells, so if the real pathogen enters later, the body recognizes it quickly and mounts a faster, stronger response.</p>]]></text>
+    </responsesample>
+    <enableautograde>1</enableautograde>
+    <itemtype>0</itemtype>
+    <itemcount>0</itemcount>
+    <showfeedback>2</showfeedback>
+    <showcalculation>2</showcalculation>
+    <showtextstats>2</showtextstats>
+    <textstatitems>words</textstatitems>
+    <showgradebands>2</showgradebands>
+    <addpartialgrades>0</addpartialgrades>
+    <showtargetphrases>0</showtargetphrases>
+    <errorcmid>0</errorcmid>
+    <errorpercent>0</errorpercent>
+    <errorfullmatch>0</errorfullmatch>
+    <errorcasesensitive>0</errorcasesensitive>
+    <errorignorebreaks>0</errorignorebreaks>
+    <correctfeedback format="html">
+      <text><![CDATA[<p>The AI rubric identified a complete explanation.</p>]]></text>
+    </correctfeedback>
+    <incorrectfeedback format="html">
+      <text><![CDATA[<p>The AI rubric found missing or inaccurate immune-system ideas.</p>]]></text>
+    </incorrectfeedback>
+    <partiallycorrectfeedback format="html">
+      <text><![CDATA[<p>The AI rubric identified some correct ideas and some gaps.</p>]]></text>
+    </partiallycorrectfeedback>
+    <answers>
+      <gradeband percent="0">0</gradeband>
+    </answers>
+  </question>
+
+  <question type="essayautograde">
+    <name>
+      <text>EA Expert 05 - Hybrid AI Climate Feedbacks and Vocabulary</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Explain how melting Arctic sea ice can affect Earth's energy balance. Include albedo, greenhouse gases, and at least one feedback loop in your answer.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>A strong answer explains that melting ice lowers albedo, darker ocean absorbs more solar energy, warming increases, and feedback loops can amplify the change. Greenhouse gases affect how much outgoing infrared radiation is trapped.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>6.0000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>14</responsefieldlines>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <aiassistant>aiprovider_openai</aiassistant>
+    <aipercent>70</aipercent>
+    <aidefergrading>1</aidefergrading>
+    <allowsimilarity>10</allowsimilarity>
+    <minwordlimit>90</minwordlimit>
+    <maxwordlimit>300</maxwordlimit>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html">
+      <text><![CDATA[Grade the student's answer using only the rubric below.
+Return exactly one minified JSON object and nothing else. Close every brace.
+Use this schema only:
+{"grade":number,"grademax":100,"feedback":{"strengths":"max 8 words","missing":"max 8 words","next_step":"max 8 words"}}
+
+Question: {{questiontext}}
+Student answer: {{answertext}}
+
+Rubric for the AI portion:
+- 25 points: Explains albedo as reflectivity and states that ice has higher albedo than ocean water.
+- 25 points: Explains that darker ocean absorbs more solar energy after sea ice melts.
+- 20 points: Correctly describes a positive feedback loop: warming melts ice, lower albedo causes more warming, and more ice melts.
+- 15 points: Connects greenhouse gases to trapping outgoing infrared radiation, not to blocking incoming sunlight.
+- 15 points: Uses clear causal language and avoids unsupported claims or contradictions.
+The deterministic target phrases supply the remaining 30 percent of the Moodle grade.]]></text>
+    </graderinfo>
+    <responsetemplate format="html">
+      <text><![CDATA[]]></text>
+    </responsetemplate>
+    <responsesample format="html">
+      <text><![CDATA[<p>Sea ice has high albedo, so it reflects much of the sunlight that reaches it. When it melts, darker ocean water is exposed and absorbs more solar energy. That extra absorbed energy causes more warming, which can melt more ice, creating a positive feedback loop. Greenhouse gases add to warming because they absorb outgoing infrared radiation.</p>]]></text>
+    </responsesample>
+    <enableautograde>1</enableautograde>
+    <itemtype>2</itemtype>
+    <itemcount>90</itemcount>
+    <showfeedback>2</showfeedback>
+    <showcalculation>2</showcalculation>
+    <showtextstats>2</showtextstats>
+    <textstatitems>words</textstatitems>
+    <showgradebands>2</showgradebands>
+    <addpartialgrades>1</addpartialgrades>
+    <showtargetphrases>2</showtargetphrases>
+    <errorcmid>0</errorcmid>
+    <errorpercent>0</errorpercent>
+    <errorfullmatch>0</errorfullmatch>
+    <errorcasesensitive>0</errorcasesensitive>
+    <errorignorebreaks>0</errorignorebreaks>
+    <correctfeedback format="html">
+      <text><![CDATA[<p>Your answer met the AI rubric and vocabulary guardrails.</p>]]></text>
+    </correctfeedback>
+    <incorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer needs more accurate climate-system reasoning.</p>]]></text>
+    </incorrectfeedback>
+    <partiallycorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer has some correct ideas but needs stronger causal links.</p>]]></text>
+    </partiallycorrectfeedback>
+    <answers>
+      <targetphrase percent="30" divisor="3" fullmatch="1" casesensitive="0" ignorebreaks="1">albedo</targetphrase>
+      <targetphrase percent="30" divisor="3" fullmatch="0" casesensitive="0" ignorebreaks="1">greenhouse gases</targetphrase>
+      <targetphrase percent="30" divisor="3" fullmatch="0" casesensitive="0" ignorebreaks="1">feedback loop</targetphrase>
+    </answers>
+  </question>
+</quiz>
