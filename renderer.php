@@ -196,6 +196,11 @@ class qtype_essayautograde_renderer extends qtype_with_combined_feedback_rendere
             }
         }
 
+        if ($readonly && $question->should_defer_ai_grading() && $qa->get_state() == question_state::$needsgrading) {
+            $pending = get_string('aideferredpending', $this->plugin_name());
+            $result .= html_writer::tag('div', $pending, array('class' => 'alert alert-info my-2'));
+        }
+
         $result .= html_writer::tag('div', $files, array('class' => 'attachments'));
         $result .= html_writer::end_tag('div'); // div.ablock
 

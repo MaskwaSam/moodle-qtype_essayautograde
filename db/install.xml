@@ -19,6 +19,7 @@
         <FIELD NAME="graderinfoformat" TYPE="int" LENGTH="4" NOTNULL="true" DEFAULT="0" SEQUENCE="false" COMMENT="The text format for graderinfo."/>
         <FIELD NAME="aiassistant" TYPE="char" LENGTH="255" NOTNULL="true" SEQUENCE="false" COMMENT="The AI assistant, if any, used to generate feedback and a preliminary grade."/>
         <FIELD NAME="aipercent" TYPE="int" LENGTH="4" NOTNULL="true" DEFAULT="0" SEQUENCE="false" COMMENT="The percentage contribution of the AI grade to the total question grade."/>
+        <FIELD NAME="aidefergrading" TYPE="int" LENGTH="2" NOTNULL="true" DEFAULT="0" SEQUENCE="false" COMMENT="Whether AI grading should be deferred to the scheduled task."/>
         <FIELD NAME="responsetemplate" TYPE="text" NOTNULL="false" SEQUENCE="false" COMMENT="The template to pre-populate student's response field during attempt."/>
         <FIELD NAME="responsetemplateformat" TYPE="int" LENGTH="4" NOTNULL="true" DEFAULT="0" SEQUENCE="false" COMMENT="The text format for responsetemplate."/>
         <FIELD NAME="responsesample" TYPE="text" NOTNULL="false" SEQUENCE="false" COMMENT="The sample to pre-populate student's response field during attempt."/>

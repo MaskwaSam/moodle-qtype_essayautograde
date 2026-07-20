@@ -148,6 +148,15 @@ class qtype_essayautograde_edit_form extends qtype_essay_edit_form {
                 $mform->addHelpButton($name, $name, $plugin);
                 $mform->setType($name, PARAM_INT);
                 $mform->setDefault($name, $this->get_my_default_value($name, 0));
+
+                $name = 'aidefergrading';
+                $label = get_string($name, $plugin);
+                $mform->addElement('selectyesno', $name, $label);
+                $mform->addHelpButton($name, $name, $plugin);
+                $mform->setType($name, PARAM_INT);
+                $mform->setDefault($name, $this->get_my_default_value($name, 0));
+                $mform->disabledIf($name, 'aiassistant', 'eq', '');
+                $mform->disabledIf($name, 'aipercent', 'eq', 0);
             }
         }
 
@@ -445,7 +454,7 @@ class qtype_essayautograde_edit_form extends qtype_essay_edit_form {
         $names = array('enableautograde', 'itemtype', 'itemcount',
                        'showfeedback', 'showcalculation', 'showtextstats',
                        'showgradebands', 'addpartialgrades', 'showtargetphrases',
-                       'errorcmid', 'errorpercent', 'aipercent');
+                       'errorcmid', 'errorpercent', 'aipercent', 'aidefergrading');
         foreach ($names as $name) {
             if (! isset($question->options->$name)) {
                 $question->options->$name = 0;

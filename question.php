@@ -63,6 +63,9 @@ class qtype_essayautograde_question extends qtype_essay_question implements ques
     /** @var int */
     public $aipercent;
 
+    /** @var int */
+    public $aidefergrading;
+
     // Essay fields
     // ============
     // responsetemplate
@@ -281,6 +284,12 @@ class qtype_essayautograde_question extends qtype_essay_question implements ques
      * @return array (float, integer) the fraction, and the state.
      */
     public function grade_response(array $response) {
+        if ($this->should_defer_ai_grading()) {
+            $this->update_current_response($response, null, false);
+            return array(null, question_state::$needsgrading);
+        }
+
+        $fraction = null;
         $this->update_current_response($response, null, true);
         if ($this->enableautograde) {
             $fraction = $this->get_current_response('autofraction');
@@ -290,6 +299,18 @@ class qtype_essayautograde_question extends qtype_essay_question implements ques
             $state = question_state::manually_graded_state_for_fraction(null);
         }
         return array($fraction, $state);
+    }
+
+    /**
+     * Whether this response should wait for the scheduled task before being graded.
+     *
+     * @return bool
+     */
+    public function should_defer_ai_grading(): bool {
+        return (! empty($this->enableautograde) &&
+                ! empty($this->aidefergrading) &&
+                ! empty($this->aiassistant) &&
+                ! empty($this->aipercent));
     }
 
     /**
@@ -611,10 +632,12 @@ class qtype_essayautograde_question extends qtype_essay_question implements ques
             // Increment the raw fraction by the percent for grade bands.
             $rawfraction += (($completepercent + $partialpercent) / 100);
 
-            // Increment the raw fraction by the percent for the AI grade.
-            if ($this->ai && $this->ai->grade && $this->ai->grademax && $this->aipercent) {
-                $rawfraction += (($this->ai->grade / $this->ai->grademax) * ($this->aipercent / 100));
-            }
+        }
+
+        // Increment the raw fraction by the percent for the AI grade.
+        if ($this->ai && is_numeric($this->ai->grade) && is_numeric($this->ai->grademax) &&
+                $this->ai->grademax && $this->aipercent) {
+            $rawfraction += (($this->ai->grade / $this->ai->grademax) * ($this->aipercent / 100));
         }
 
         // deduct penalties for common errors
@@ -1190,9 +1213,10 @@ class qtype_essayautograde_question extends qtype_essay_question implements ques
      *
      * @global \stdClass $USER The global user object.
      * @param string $answertext The student's submitted answer text.
+     * @param bool $store Whether to store the AI result immediately in attempt step data.
      * @return object|null An object containing AI feedback and grading info, or null if AI is unavailable.
      */
-    public function get_ai_feedback($answertext) {
+    public function get_ai_feedback($answertext, $store = true) {
         global $DB, $USER;
 
         // Define AI action and manager class names.
@@ -1261,7 +1285,7 @@ class qtype_essayautograde_question extends qtype_essay_question implements ques
             $ai->grademax = ($ai->grademax ?? 100);
             $ai->feedback = ($ai->feedback ?? '');
             $ai->feedbackformat = ($ai->feedbackformat ?? FORMAT_PLAIN);
-            return $this->store_ai_feedback($ai);
+            return ($store ? $this->store_ai_feedback($ai) : $ai);
         }
 
         // Oops, there was some kind of error.
@@ -1271,12 +1295,13 @@ class qtype_essayautograde_question extends qtype_essay_question implements ques
             $error = 'Unexpected response from AI assistant.';
         }
         $ai = (object)[
+            'error' => 1,
             'grade' => 0,
             'grademax' => 100,
             'feedback' => $error,
             'feedbackformat' => FORMAT_PLAIN,
         ];
-        return $this->store_ai_feedback($ai);
+        return ($store ? $this->store_ai_feedback($ai) : $ai);
     }
 
     /**
