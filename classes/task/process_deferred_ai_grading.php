@@ -284,8 +284,9 @@ class process_deferred_ai_grading extends \core\task\scheduled_task {
         }
 
         $step = $qa->get_last_step();
+        $answerstep = $qa->get_last_step_with_qt_var('answer');
         $question->apply_attempt_state($step);
-        $response = $qa->get_last_qt_data([]);
+        $response = ($answerstep ? $answerstep->get_qt_data() : $qa->get_last_qt_data([]));
         $answertext = \question_utils::to_plain_text(
             ($response['answer'] ?? ''),
             ($response['answerformat'] ?? FORMAT_HTML),
@@ -409,7 +410,12 @@ class process_deferred_ai_grading extends \core\task\scheduled_task {
                  WHERE qas.questionattemptid = :questionattemptid
               ORDER BY qas.sequencenumber DESC";
 
-        return (int)$DB->get_field_sql($sql, ['questionattemptid' => $questionattemptid], MUST_EXIST);
+        $records = $DB->get_records_sql($sql, ['questionattemptid' => $questionattemptid], 0, 1);
+        if (! $record = reset($records)) {
+            throw new \moodle_exception('invalidrecord', 'error');
+        }
+
+        return (int)$record->id;
     }
 
     /**
