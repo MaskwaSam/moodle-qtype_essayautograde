@@ -102,7 +102,7 @@
     <aiassistant></aiassistant>
     <aipercent>0</aipercent>
     <aidefergrading>0</aidefergrading>
-    <allowsimilarity>10</allowsimilarity>
+    <allowsimilarity>100</allowsimilarity>
     <minwordlimit>80</minwordlimit>
     <maxwordlimit>260</maxwordlimit>
     <maxbytes>0</maxbytes>
@@ -247,7 +247,7 @@
     <aiassistant>aiprovider_openai</aiassistant>
     <aipercent>100</aipercent>
     <aidefergrading>1</aidefergrading>
-    <allowsimilarity>10</allowsimilarity>
+    <allowsimilarity>100</allowsimilarity>
     <minwordlimit>60</minwordlimit>
     <maxwordlimit>260</maxwordlimit>
     <maxbytes>0</maxbytes>
@@ -325,7 +325,7 @@ Give 100 only for a complete, accurate answer. Give 0 for blank, copied prompt, 
     <aiassistant>aiprovider_openai</aiassistant>
     <aipercent>70</aipercent>
     <aidefergrading>1</aidefergrading>
-    <allowsimilarity>10</allowsimilarity>
+    <allowsimilarity>100</allowsimilarity>
     <minwordlimit>90</minwordlimit>
     <maxwordlimit>300</maxwordlimit>
     <maxbytes>0</maxbytes>
